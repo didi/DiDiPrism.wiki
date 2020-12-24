@@ -1,6 +1,6 @@
 Welcome to the DiDiPrism wiki!
 
-# 近期TODO
+# TODO
 1. 优化iOS界面元素的信息提取逻辑，列表的查找逻辑，及手势的解析逻辑。  Done!
 2. 修复iOS滑动后退手势的支持漏洞。  Done!
 3. 开源对 WEEX RN 等跨端框架的适配代码。
